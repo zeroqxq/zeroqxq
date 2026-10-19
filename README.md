@@ -21,17 +21,15 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=vim" title="vim" wight="40" height="40"/>
   <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" title="vscode" wight="40" height="40"/>
-  <img width="12" />
 </div>
 
 ###
   
 ### About me
 
-- 🔭 I’m currently working on **[zvl](https://github.com/zeroqxq/zvl)**
+- 🔭 I’m currently working on **[ZiMatLib](https://github.com/zeroqxq/ZiMatLib)**
 
-- 🌱 I’m currently learning **Nothing**
+- 🌱 I’m currently learning **encryption metods**
 
 - 👨‍💻 All of my projects are available at **github**
 
