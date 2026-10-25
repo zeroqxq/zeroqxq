@@ -37,7 +37,7 @@ I enjoy building things with code, exploring new ideas, and learning how technol
 ### 💬 Find me
 
 <div align="center">
-  <a href="https://t.me/zephybio">
+  <a href="https://t.me/zeroqxq">
     <img src="https://img.shields.io/badge/Telegram-Connect-2AABEE?style=for-the-badge&logo=telegram&logoColor=white" height="30" alt="Contact me on Telegram" />
   </a>
 </div>
