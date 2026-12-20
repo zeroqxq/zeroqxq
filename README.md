@@ -29,9 +29,7 @@ I enjoy building things with code, exploring new ideas, and learning how technol
   <img src="https://img.shields.io/github/followers/zeroqxq?color=236ad3&style=for-the-badge&logo=github&label=Followers" height="28" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/zeroqxq?color=236ad3&label=Stars&style=for-the-badge" height="28" alt="GitHub stars" />
   <img src="https://komarev.com/ghpvc/?username=zeroqxq&style=for-the-badge&color=236ad3" height="28" alt="Profile views" />
-  <a href="https://wakatime.com/@a116dcc1-2488-4700-9a91-31029bbacb69">
-    <img src="https://wakatime.com/badge/user/a116dcc1-2488-4700-9a91-31029bbacb69.svg?style=for-the-badge&color=236ad3" height="28" alt="WakaTime coding activity" />
-  </a>
+  <img src="https://wakatime.com/badge/user/a116dcc1-2488-4700-9a91-31029bbacb69.svg?style=for-the-badge&color=236ad3" height="28" alt="WakaTime coding activity" />
 </div>
 
 ### 💬 Find me
