@@ -8,7 +8,7 @@
 
 <img src="https://skillicons.dev/icons?i=python,cpp,c,go" alt="Python, C++, C, Go" />
 <br />
-<img src="https://skillicons.dev/icons?i=linux,arch,git,vscode,vim" alt="Linux, Arch Linux, Git, VS Code, Vim" />
+<img src="https://skillicons.dev/icons?i=linux,arch,git,vscode,vim,windows" alt="Linux, Arch Linux, Git, VS Code, Vim" />
 
 </div>
 
